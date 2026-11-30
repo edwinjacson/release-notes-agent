@@ -1,0 +1,89 @@
+{
+  "_note": "Made-up tickets for a fictional insurance website team, used for demos and tests.",
+  "tickets": [
+    {
+      "key": "WEB-1201", "issue_type": "Story", "status": "Done",
+      "summary": "Add 'Get a quote' call to action to the home insurance hero banner",
+      "description": "Authors can set a CTA link on the hero component. New dialog field ctaLink. Needs a content update on the home insurance landing page after release.",
+      "labels": ["frontend"], "components": ["Hero"],
+      "linked_prs": ["https://github.com/example/site/pull/412"]
+    },
+    {
+      "key": "WEB-1207", "issue_type": "Story", "status": "Done",
+      "summary": "Show renewal date on the My Policies dashboard",
+      "description": "Call the policy API and display the renewal date for each policy. Uses the existing policy-service endpoint.",
+      "labels": ["customer-portal"], "components": ["Dashboard"],
+      "linked_prs": ["https://github.com/example/site/pull/415"]
+    },
+    {
+      "key": "WEB-1210", "issue_type": "Story", "status": "Done",
+      "summary": "Add postcode lookup to the car insurance quote form",
+      "description": "Integrates the address lookup service. New OSGi config for the lookup API key and endpoint in each environment.",
+      "labels": ["quote-journey"], "components": ["Forms"],
+      "linked_prs": ["https://github.com/example/site/pull/419"]
+    },
+    {
+      "key": "WEB-1188", "issue_type": "Bug", "status": "Done",
+      "summary": "Footer links open in the same tab on mobile Safari",
+      "description": "target attribute was dropped by the footer model on iOS.",
+      "labels": ["frontend"], "components": ["Footer"],
+      "linked_prs": ["https://github.com/example/site/pull/408"]
+    },
+    {
+      "key": "WEB-1195", "issue_type": "Bug", "status": "Done",
+      "summary": "Claim form fails when the description has more than 500 characters",
+      "description": "Increase the column size for claim description. Flyway migration V42__claim_description_length.sql alters table claim_draft.",
+      "labels": ["claims"], "components": ["Forms"],
+      "linked_prs": ["https://github.com/example/claims-service/pull/77"]
+    },
+    {
+      "key": "WEB-1199", "issue_type": "Bug", "status": "Done",
+      "summary": "Search results page shows duplicate FAQ entries",
+      "description": "Dispatcher cache served stale search index fragments. Fix in the search servlet; flush dispatcher cache for /content/site/en/search after deploy.",
+      "labels": ["search"], "components": ["Search"],
+      "linked_prs": []
+    },
+    {
+      "key": "WEB-1215", "issue_type": "Task", "status": "Done",
+      "summary": "Upgrade policy-service microservice from JDK 17 to JDK 21",
+      "description": "Update base image, Maven compiler release, EKS build agent image and SonarQube scanner.",
+      "labels": ["platform"], "components": ["Microservices"],
+      "linked_prs": ["https://github.com/example/policy-service/pull/203"]
+    },
+    {
+      "key": "WEB-1216", "issue_type": "Task", "status": "Done",
+      "summary": "Apply AEM 6.5 LTS service pack to non-production author and publish",
+      "description": "Service pack upgrade on dev and test. Regression run required.",
+      "labels": ["platform"], "components": ["AEM"],
+      "linked_prs": ["https://github.com/example/site/pull/421"]
+    },
+    {
+      "key": "WEB-1219", "issue_type": "Task", "status": "Done",
+      "summary": "Patch CVE-2026-1123 in the Apache HTTP Server dispatcher image",
+      "description": "Rebuild dispatcher AMI with patched httpd.",
+      "labels": ["platform", "security"], "components": ["Dispatcher"],
+      "linked_prs": ["https://github.com/example/infra/pull/96"]
+    },
+    {
+      "key": "WEB-1221", "issue_type": "Task", "status": "In Review",
+      "summary": "Rotate TLS certificate on the CI load balancer",
+      "description": "Imported certificate expires next month.",
+      "labels": ["platform"], "components": ["CI"],
+      "linked_prs": []
+    },
+    {
+      "key": "WEB-1203", "issue_type": "Task", "status": "Done",
+      "summary": "Refactor hero model and add unit tests",
+      "description": "Split HeroModel into smaller classes; JUnit 5 tests.",
+      "labels": ["tech-debt"], "components": ["Hero"],
+      "linked_prs": ["https://github.com/example/site/pull/410"]
+    },
+    {
+      "key": "WEB-1222", "issue_type": "Task", "status": "Done",
+      "summary": "Update README with local Vagrant setup steps",
+      "description": "Documentation for new joiners.",
+      "labels": ["docs"], "components": [],
+      "linked_prs": []
+    }
+  ]
+}
